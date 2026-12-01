@@ -1,7 +1,8 @@
+import os
 import google.generativeai as genai
-import fitz  # PyMuPDF
+import fitz 
 
-genai.configure(api_key= "AIzaSyCsiRFp8iZoRw7_21smG3MKqd34sasSSos")
+genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
 
 def extract_text_from_pdf(pdf_path):
     text = ""
